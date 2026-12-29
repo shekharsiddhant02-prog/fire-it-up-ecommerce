@@ -132,7 +132,7 @@ class ShopRequestHandler(SimpleHTTPRequestHandler):
         if request_path == "/api/products":
             self.send_json(200, PRODUCTS)
             return
-        if request_path in ("/fire_it_up.html", "/style.css", "/script.js"):
+        if request_path in ("/fire_it_up.html", "/style.css", "/fire_it_up.js"):
             self.path = request_path
             super().do_GET()
             return
